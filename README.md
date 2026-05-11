@@ -1,4 +1,4 @@
-# 🧠 Data Analysis & Prediction
+# 🧠 ML Classification Model Training
 
 > *Train, compare, and understand machine learning models — without writing a single line of code.*
 
@@ -10,7 +10,7 @@ A Streamlit app that lets you upload your data, clean it, train multiple classif
 
 ```bash
 # Clone the repo
-git clone https://github.com/Bilal-Ahmad-5/Data-Analysis-and-Prediction.git
+git clone https://github.com/Bilal-Ahmad-5/ML-Classification-Model-Training.git
 cd classification-model-builder
 
 # Set up environment
